@@ -1,0 +1,16 @@
+//Phân tích
+có 2 vấn đề: +value sai kiểu khi khai báo là boolean nhưng giá trị trả về là "Mở_Cửa"
+             + Checkbox không gửi khi bỏ tick, thiếu hidden
+//Vết lại form:
+<form action="/merchant/update-profile" method="POST">
+    <label>Tên cửa hàng:</label>
+    <input type="text" name="name" />
+    <label>Số điện thoại:</label>
+    <input type="text" name="phone" />
+    <input type="hidden" name="active" value="false"/>
+    <label>Đang mở cửa:</label>
+    <input type="checkbox" name="active" value="true"/>
+
+    <button type="submit">Lưu thông tin</button>
+
+</form>
